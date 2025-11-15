@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #C9EDDC; /* cor de fundo principal */
+  color: #002427; /* texto padrão escuro */
+}
+
+header {
+  background: #002427; /* cor principal escura */
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+main {
+  padding: 20px;
+}
+
+.column-manager {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.column-manager input {
+  padding: 8px;
+  border: 1px solid #89B6A5;
+  border-radius: 5px;
+  width: 220px;
+  background: white;
+  color: #002427;
+}
+
+.column-manager button {
+  background: #002427; /* botão principal */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.column-manager button:hover {
+  background: #89B6A5; /* destaque suave no hover */
+  color: #002427;
+}
+
+.board {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: flex-start;
+}
+
+.column {
+  background: #ffffff;
+  border: 2px solid #89B6A5;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  width: 260px;
+  padding: 10px;
+  transition: 0.3s;
+}
+
+.column:hover {
+  border-color: #002427;
+}
+
+.column h2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  color: #002427;
+}
+
+.column h2 button {
+  background: transparent;
+  border: none;
+  color: #d32f2f;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.task {
+  background: #89B6A5; /* verde médio */
+  border: 1px solid #002427;
+  border-radius: 8px;
+  padding: 8px;
+  margin-bottom: 8px;
+  cursor: grab;
+  position: relative;
+  transition: 0.2s;
+  color: #002427;
+}
+
+.task:hover {
+  background: #A4D0BF; /* um tom mais claro no hover */
+}
+
+.task.dragging {
+  opacity: 0.5;
+}
+
+.task-buttons {
+  display: flex;
+  gap: 5px;
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+
+.task:hover .task-buttons {
+  opacity: 1;
+}
+
+.task-buttons button {
+  background: #002427;
+  border: none;
+  color: white;
+  border-radius: 4px;
+  padding: 2px 5px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.task-buttons button:hover {
+  background: #89B6A5;
+  color: #002427;
+}
+
+.add-task-btn {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+  background: #002427;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.add-task-btn:hover {
+  background: #89B6A5;
+  color: #002427;
+}
+
+#shareBtn {
+  background: #002427;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#shareBtn:hover {
+  background: #89B6A5;
+  color: #002427;
+}
+

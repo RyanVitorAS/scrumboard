@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScrumBoard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>ScrumBoard</h1>
+    <p>Personalize colunas e adicione tarefas diretamente onde desejar</p>
+  </header>
+
+  <main>
+    <section class="column-manager">
+  <input type="text" id="newColumnName" placeholder="Nome da nova coluna">
+
+  <button id="addColumnBtn">➕ Adicionar Coluna</button>
+
+  <button id="shareBtn">🔗 Compartilhar</button>
+</section>
+
+
+    <section class="board" id="board">
+      <!-- Colunas criadas dinamicamente -->
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
